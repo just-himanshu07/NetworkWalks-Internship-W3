@@ -1,6 +1,6 @@
 # NETWORKWALKS - Week 03 - Password Cracking with John the Ripper
 
-- **Name:** Naduni Umeda
+- **Name:** Himanshu Raj
 - **Batch:** B084
 - **Module:** NETWORKWALKS - WK3
 
